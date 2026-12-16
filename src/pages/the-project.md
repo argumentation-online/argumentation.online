@@ -20,13 +20,9 @@ Thematisch gibt es für die auf _argumentation.online_ veröffentlichten Argumen
 
 ## mitmachen
 
-**Sie werden bei der Suche nach einem bestimmten Argument nicht fündig?**
+**Sie möchten das Projekt als federführende Herausgeber*in weiter betreuen?**
 
-Schlagen Sie ein Argument zur Analyse vor! (Bitte fügen Sie den entsprechenden Textabschnitt Ihrem Vorschlag bei.) [→ kontakt](#kontakt)
-
-**Sie haben ein Argument rekonstruiert?**
-
-Reichen Sie Ihre Argumentrekonstruktion zur Veröffentlichung ein! (Bitte verwenden Sie dafür bevorzugt unser [Online-Formular](https://forms.gle/TfHWZUELvRNJT14s5); alternativ können Sie eine <a target="_blank" href="/resources/AUTOR1-AUTOR2_ArgOnl-JAHR-NUMMER.md.zip">Markdown-Vorlage</a> oder [Word-Vorlage](/resources/AUTOR1-AUTOR2_ArgOnl-JAHR-NUMMER.docx) benutzen, beachten Sie dabei die darin enthaltenen Hinweise.) [→ kontakt](#kontakt)
+Bitte wenden Sie sich an [David Löwenstein](loewenstein@hhu.de) oder [Gregor Betz](gregor.betz@kit.edu). 
 
 ## herausgeber:innen
 
@@ -37,7 +33,5 @@ Reichen Sie Ihre Argumentrekonstruktion zur Veröffentlichung ein! (Bitte verwen
 Inspiriert von _Just the Arguments. 100 of the Most Important Arguments in Western Philosophy_ (hrsg. von Michael Bruce und Steven Barbone, Chichester: Wiley-Blackwell, 2011), ist die Idee zu _argumentation.online_ im Rahmen des [DFG-Forschungsnetzwerks „Argumentieren in der Schule“](https://blogs.phil.hhu.de/argumentiereninderschule/) entstanden und wird dort weiterentwickelt.
 
 ## kontakt
-
-Für Einreichungen: [Online-Formular](https://forms.gle/TfHWZUELvRNJT14s5) und [einreichung@argumentation.online](mailto:einreichung@argumentation.online)
 
 Für Vorschläge und weitere Anfragen: [kontakt@argumentation.online](mailto:kontakt@argumentation.online)
