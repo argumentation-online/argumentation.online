@@ -1,9 +1,9 @@
 # Impressum
 
-Junior-Prof. Dr. Dominik Balg
+Prof. Gregor Betz
 
-Johannes Gutenberg-Universität – Philosophisches Seminar
+KIT – Department für Philosophie
 
-Jakob-Welder-Weg 18
+Douglasstraße 24
   
-55128 Mainz
+76135 Karlsruhe
