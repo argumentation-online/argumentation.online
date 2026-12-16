@@ -14,17 +14,33 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Update tlmgr
-        run: tlmgr update --self
-        
-      - name: install TeX class and packages
+      # mirror.ctan.org redirects to a random mirror, which may be down or hang.
+      # So limit each attempt's duration and retry, falling back to fixed mirrors.
+      - name: install TeX packages and fonts
+        timeout-minutes: 20
         run: |
-          tlmgr install koma-script titling datetime2 datetime2-german datetime2-english tracklang etoolbox xkeyval
-          
-      - name: install font
-        run: |
-          tlmgr install libertinus libertinus-otf libertinus-fonts
-          
+          install_packages() {
+            timeout 60 tlmgr --repository "$1" update --self &&
+            timeout 180 tlmgr --repository "$1" install \
+              koma-script titling datetime2 datetime2-german datetime2-english \
+              tracklang etoolbox xkeyval \
+              libertinus libertinus-otf libertinus-fonts
+          }
+          for host in \
+            https://mirror.ctan.org \
+            https://mirrors.mit.edu/CTAN \
+            https://mirrors.rit.edu/CTAN \
+            https://mirror.ctan.org
+          do
+            if install_packages "$host/systems/texlive/tlnet"; then
+              exit 0
+            fi
+            echo "::warning::TeX package installation via $host failed, trying next mirror"
+            sleep 5
+          done
+          echo "::error::TeX package installation failed with all mirrors"
+          exit 1
+
       - name: prepare output directories
         run: |
           for d in reconstructions/*/; do
